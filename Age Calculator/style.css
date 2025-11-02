@@ -1,0 +1,60 @@
+
+input{
+    width: 250px;
+    height: 30px;
+    border-radius:5px;
+}
+
+.btn{
+    margin-top:20px;
+}
+
+button{
+    color: white;
+    background: rgb(4, 71, 126);
+    border: none;
+    height: 30px;
+    width: 110px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+#calculatedage{
+    margin-top: 10px;
+}
+
+button:hover{
+    background: blue;
+}
+
+.main{
+    text-align: center;
+    width: 350px;
+    height: 250px;
+    border-radius: 10px;
+    background: rgb(245, 240, 240);
+}
+
+.background{
+    background: rgb(197, 193, 193);
+    width:400px;
+    height: 300px;
+    display: grid;
+    place-content: center center;
+    border-radius: 10px;
+    box-shadow: 2px 2px 3px black;
+    margin-top: 90px;
+}
+
+body{
+    background: saddlebrown;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.go{
+    margin-top: -5px;
+    color: red;
+}
